@@ -1,0 +1,16 @@
+  656  tail worksheetA.log
+  657  cd Desktop
+  658  ls -latr;mkdir cs149;cd cs149
+  659  git init
+  660  git remote add origin https://github.com/wongledongle/cs149.git
+  661  git config --global user.email artbowong@gmail.com
+  662  git config --global user.name ArthurWong
+  663  mkdir WS_bonus
+  664  cd WS_bonus
+  665  git add .
+  666  wget -0 out.pdf https://tinyurl.com/yy94jltt
+  667  curl -0 out.pdf https://tinyurl.com/yy94jltt
+  668  ls -latr
+  669  curl -0 out.pdf https://tinyurl.com/yy94jltt
+  670  curl -L -o out.pdf https://tinyurl.com/yy94jltt\n
+  671  ls -latr
